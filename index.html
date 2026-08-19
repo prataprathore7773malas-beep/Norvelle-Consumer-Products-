@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Norvelle Consumer Products | Building Modern FMCG Brands</title>
+
   <meta
     name="description"
     content="Norvelle Consumer Products — Building modern FMCG brands including LOCA Beverages, Bloopi's and Cereal Bae."
@@ -12,6 +13,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
     rel="stylesheet"
@@ -87,16 +89,20 @@
       box-shadow: 0 12px 35px rgba(0,0,0,.06);
     }
 
-    .brand-logo {
-      display: flex;
+    /* NORVELLE TEXT IN NAVBAR */
+
+    .brand-name {
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: -0.7px;
+      color: #101512;
+      display: inline-flex;
       align-items: center;
     }
 
-    .brand-logo img {
-      width: 145px;
-      height: 48px;
-      object-fit: contain;
-      object-position: left center;
+    .brand-name span {
+      color: var(--orange);
+      margin-left: 1px;
     }
 
     .nav-links {
@@ -256,7 +262,9 @@
       transform: translateY(-3px);
     }
 
-    /* HERO BRAND CLOUD */
+    /* =========================
+       HERO BRAND CLOUD
+    ========================== */
 
     .brand-cloud {
       min-height: 500px;
@@ -300,26 +308,22 @@
       box-shadow: 0 30px 70px rgba(23,60,45,.2);
     }
 
-    .brand-center strong {
-      font-size: 21px;
-      line-height: 1.15;
+    /* NORVELLE LOGO INSIDE GREEN CIRCLE */
+
+    .brand-center img {
+      width: 120px;
+      max-height: 70px;
+      object-fit: contain;
+      margin: 0 auto 10px;
     }
 
     .brand-center small {
       display: block;
-      margin-top: 8px;
+      margin-top: 5px;
       font-size: 10px;
       letter-spacing: 1.5px;
       text-transform: uppercase;
       opacity: .7;
-    }
-
-    .brand-center img {
-      width: 125px;
-      max-height: 85px;
-      object-fit: contain;
-      margin: 0 auto 12px;
-      filter: brightness(0) invert(1);
     }
 
     .floating-brand {
@@ -366,12 +370,19 @@
     }
 
     @keyframes float {
-      0%,100% { transform: translateY(0); }
-      50% { transform: translateY(-10px); }
+      0%,100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
     }
 
     @keyframes rotate {
-      to { transform: rotate(360deg); }
+      to {
+        transform: rotate(360deg);
+      }
     }
 
     /* =========================
@@ -407,7 +418,9 @@
     }
 
     @keyframes marquee {
-      to { transform: translateX(-50%); }
+      to {
+        transform: translateX(-50%);
+      }
     }
 
     /* =========================
@@ -937,9 +950,8 @@
         width: calc(100% - 20px);
       }
 
-      .brand-logo img {
-        width: 125px;
-        height: 43px;
+      .brand-name {
+        font-size: 16px;
       }
 
       .hero {
@@ -966,12 +978,8 @@
       }
 
       .brand-center img {
-        width: 95px;
-        max-height: 60px;
-      }
-
-      .brand-center strong {
-        font-size: 16px;
+        width: 90px;
+        max-height: 55px;
       }
 
       .floating-brand {
@@ -1048,18 +1056,30 @@
 
   <header class="navbar">
 
-    <a href="#home" class="brand-logo">
-      <img src="logo.png" alt="Norvelle Consumer Products">
+    <!-- CHANGED: OLD NORVELLE TEXT BACK -->
+    <a href="#home" class="brand-name">
+      NORVELLE<span>.</span>
     </a>
 
     <nav class="nav-links" id="navLinks">
+
       <a href="#about">About</a>
+
       <a href="#brands">Our Brands</a>
+
       <a href="#philosophy">Approach</a>
-      <a href="#contact" class="nav-cta">Business Enquiry</a>
+
+      <a href="#contact" class="nav-cta">
+        Business Enquiry
+      </a>
+
     </nav>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+    <button
+      class="menu-btn"
+      id="menuBtn"
+      aria-label="Open menu"
+    >
       ☰
     </button>
 
@@ -1096,6 +1116,7 @@
           </p>
 
           <div class="hero-actions">
+
             <a href="#brands" class="btn btn-dark">
               Explore Our Brands →
             </a>
@@ -1103,6 +1124,7 @@
             <a href="#contact" class="btn btn-light">
               Distribution Enquiry
             </a>
+
           </div>
 
         </div>
@@ -1112,23 +1134,60 @@
 
           <div class="brand-orbit"></div>
 
+
+          <!-- CHANGED: NORVELLE LOGO IN CENTER -->
+
           <div class="brand-center">
+
             <div>
-              <img src="logo.png" alt="Norvelle Consumer Products">
-              <small>Brand House</small>
+
+              <img
+                src="logo.png"
+                alt="Norvelle Consumer Products"
+              >
+
+              <small>
+                Brand House
+              </small>
+
             </div>
+
           </div>
+
+
+          <!-- LOCA -->
 
           <div class="floating-brand brand-loca">
-            <img src="l.png" alt="LOCA Beverages">
+
+            <img
+              src="l.png"
+              alt="LOCA Beverages"
+            >
+
           </div>
+
+
+          <!-- BLOOPI'S -->
 
           <div class="floating-brand brand-bloopi">
-            <img src="b.png" alt="Bloopi's">
+
+            <img
+              src="b.png"
+              alt="Bloopi's"
+            >
+
           </div>
 
+
+          <!-- CEREAL BAE -->
+
           <div class="floating-brand brand-cereal">
-            <img src="c.png" alt="Cereal Bae">
+
+            <img
+              src="c.png"
+              alt="Cereal Bae"
+            >
+
           </div>
 
         </div>
@@ -1146,15 +1205,37 @@
 
       <div class="marquee-track">
 
-        <div class="marquee-item">LOCA Beverages</div>
-        <div class="marquee-item">Bloopi's</div>
-        <div class="marquee-item">Cereal Bae</div>
-        <div class="marquee-item">Modern FMCG</div>
+        <div class="marquee-item">
+          LOCA Beverages
+        </div>
 
-        <div class="marquee-item">LOCA Beverages</div>
-        <div class="marquee-item">Bloopi's</div>
-        <div class="marquee-item">Cereal Bae</div>
-        <div class="marquee-item">Modern FMCG</div>
+        <div class="marquee-item">
+          Bloopi's
+        </div>
+
+        <div class="marquee-item">
+          Cereal Bae
+        </div>
+
+        <div class="marquee-item">
+          Modern FMCG
+        </div>
+
+        <div class="marquee-item">
+          LOCA Beverages
+        </div>
+
+        <div class="marquee-item">
+          Bloopi's
+        </div>
+
+        <div class="marquee-item">
+          Cereal Bae
+        </div>
+
+        <div class="marquee-item">
+          Modern FMCG
+        </div>
 
       </div>
 
@@ -1182,18 +1263,21 @@
 
         </div>
 
+
         <div class="about-copy reveal">
 
           <p>
-            <strong>Norvelle Consumer Products</strong> is building
-            modern FMCG brands with their own distinct identities
-            and consumer appeal.
+            <strong>
+              Norvelle Consumer Products
+            </strong>
+            is building modern FMCG brands with their own
+            distinct identities and consumer appeal.
           </p>
 
           <p>
             The current portfolio brings together beverage,
-            snack and cereal-focused brands — each designed with
-            a different personality and positioning.
+            snack and cereal-focused brands — each designed
+            with a different personality and positioning.
           </p>
 
           <p class="about-note">
@@ -1225,8 +1309,8 @@
         </h2>
 
         <p>
-          Three distinct brand identities, each with its own
-          personality and consumer proposition.
+          Three distinct brand identities, each with its
+          own personality and consumer proposition.
         </p>
 
       </div>
@@ -1234,22 +1318,35 @@
 
       <div class="brand-grid">
 
+
         <!-- LOCA -->
 
         <article class="brand-card loca-card reveal">
 
           <div class="card-number">
+
             <span>01</span>
+
             <span>BEVERAGES</span>
+
           </div>
 
+
           <div class="brand-logo-box">
-            <img src="l.png" alt="LOCA Beverages logo">
+
+            <img
+              src="l.png"
+              alt="LOCA Beverages logo"
+            >
+
           </div>
+
 
           <div>
 
-            <h3>LOCA Beverages</h3>
+            <h3>
+              LOCA Beverages
+            </h3>
 
             <p>
               Fizz up your vibe. Desi drinks with a global vibe,
@@ -1266,22 +1363,34 @@
         </article>
 
 
-        <!-- BLOOPI -->
+        <!-- BLOOPI'S -->
 
         <article class="brand-card bloopi-card reveal">
 
           <div class="card-number">
+
             <span>02</span>
+
             <span>FOOD BRAND</span>
+
           </div>
 
+
           <div class="brand-logo-box">
-            <img src="b.png" alt="Bloopi's logo">
+
+            <img
+              src="b.png"
+              alt="Bloopi's logo"
+            >
+
           </div>
+
 
           <div>
 
-            <h3>Bloopi's</h3>
+            <h3>
+              Bloopi's
+            </h3>
 
             <p>
               That childhood craving? BACK. Same nostalgia.
@@ -1303,17 +1412,29 @@
         <article class="brand-card cereal-card reveal">
 
           <div class="card-number">
+
             <span>03</span>
+
             <span>CEREAL</span>
+
           </div>
 
+
           <div class="brand-logo-box">
-            <img src="c.png" alt="Cereal Bae logo">
+
+            <img
+              src="c.png"
+              alt="Cereal Bae logo"
+            >
+
           </div>
+
 
           <div>
 
-            <h3>Cereal Bae</h3>
+            <h3>
+              Cereal Bae
+            </h3>
 
             <p>
               A modern cereal brand within the Norvelle
@@ -1351,8 +1472,8 @@
         </h2>
 
         <p>
-          Norvelle brings together distinctive consumer brands
-          under one growing portfolio.
+          Norvelle brings together distinctive consumer
+          brands under one growing portfolio.
         </p>
 
       </div>
@@ -1360,17 +1481,20 @@
 
       <div class="principles">
 
+
         <div class="principle reveal">
 
-          <span>01 — MODERN</span>
+          <span>
+            01 — MODERN
+          </span>
 
           <h3>
             Contemporary Brands
           </h3>
 
           <p>
-            Building FMCG identities that feel relevant to
-            today's consumers.
+            Building FMCG identities that feel relevant
+            to today's consumers.
           </p>
 
         </div>
@@ -1378,15 +1502,17 @@
 
         <div class="principle reveal">
 
-          <span>02 — DISTINCTIVE</span>
+          <span>
+            02 — DISTINCTIVE
+          </span>
 
           <h3>
             Own Personality
           </h3>
 
           <p>
-            Each brand has its own visual identity, voice and
-            consumer proposition.
+            Each brand has its own visual identity,
+            voice and consumer proposition.
           </p>
 
         </div>
@@ -1394,15 +1520,17 @@
 
         <div class="principle reveal">
 
-          <span>03 — PORTFOLIO</span>
+          <span>
+            03 — PORTFOLIO
+          </span>
 
           <h3>
             Growing Together
           </h3>
 
           <p>
-            LOCA Beverages, Bloopi's and Cereal Bae form the
-            current Norvelle brand portfolio.
+            LOCA Beverages, Bloopi's and Cereal Bae
+            form the current Norvelle brand portfolio.
           </p>
 
         </div>
@@ -1445,11 +1573,13 @@
             href="tel:+919988441668"
             class="contact-link"
           >
+
             <span class="contact-label">
               Call Us
             </span>
 
             +91 99884 41668
+
           </a>
 
 
@@ -1487,9 +1617,20 @@
 
       <div class="footer-brand">
 
-        <a href="#home" class="footer-logo">
-          <img src="logo.png" alt="Norvelle Consumer Products">
+        <!-- NORVELLE LOGO IN FOOTER -->
+
+        <a
+          href="#home"
+          class="footer-logo"
+        >
+
+          <img
+            src="logo.png"
+            alt="Norvelle Consumer Products"
+          >
+
         </a>
+
 
         <p>
           Building Modern FMCG Brands.
@@ -1502,7 +1643,9 @@
 
         <div class="footer-col">
 
-          <h4>Brands</h4>
+          <h4>
+            Brands
+          </h4>
 
           <a href="#brands">
             LOCA Beverages
@@ -1521,7 +1664,9 @@
 
         <div class="footer-col">
 
-          <h4>Connect</h4>
+          <h4>
+            Connect
+          </h4>
 
           <a href="#contact">
             Business Enquiry
@@ -1541,7 +1686,8 @@
     <div class="footer-bottom">
 
       <span>
-        © <span id="year"></span> Norvelle Consumer Products.
+        © <span id="year"></span>
+        Norvelle Consumer Products.
         All rights reserved.
       </span>
 
@@ -1590,17 +1736,25 @@
        MOBILE MENU
     ========================== */
 
-    const menuBtn = document.getElementById("menuBtn");
-    const navLinks = document.getElementById("navLinks");
+    const menuBtn =
+      document.getElementById("menuBtn");
+
+    const navLinks =
+      document.getElementById("navLinks");
+
 
     menuBtn.addEventListener("click", () => {
 
       navLinks.classList.toggle("active");
 
       if (navLinks.classList.contains("active")) {
+
         menuBtn.textContent = "×";
+
       } else {
+
         menuBtn.textContent = "☰";
+
       }
 
     });
@@ -1608,16 +1762,19 @@
 
     /* Close menu after clicking */
 
-    document.querySelectorAll(".nav-links a").forEach(link => {
+    document
+      .querySelectorAll(".nav-links a")
+      .forEach(link => {
 
-      link.addEventListener("click", () => {
+        link.addEventListener("click", () => {
 
-        navLinks.classList.remove("active");
-        menuBtn.textContent = "☰";
+          navLinks.classList.remove("active");
+
+          menuBtn.textContent = "☰";
+
+        });
 
       });
-
-    });
 
 
     /* =========================
@@ -1626,6 +1783,7 @@
 
     const revealElements =
       document.querySelectorAll(".reveal");
+
 
     const revealObserver =
       new IntersectionObserver(
@@ -1637,7 +1795,9 @@
 
               entry.target.classList.add("show");
 
-              revealObserver.unobserve(entry.target);
+              revealObserver.unobserve(
+                entry.target
+              );
 
             }
 
@@ -1680,7 +1840,8 @@
 
       if (window.innerWidth > 950) {
 
-        const scrollY = window.scrollY;
+        const scrollY =
+          window.scrollY;
 
         if (scrollY < window.innerHeight) {
 
